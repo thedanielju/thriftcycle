@@ -1,0 +1,18 @@
+[Unit]
+Description=ThriftCycle FastAPI backend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=thriftcycle
+Group=thriftcycle
+WorkingDirectory=/opt/thriftcycle
+Environment=PYTHONPATH=/opt/thriftcycle
+EnvironmentFile=/etc/thriftcycle/thriftcycle-backend.env
+ExecStart=/opt/thriftcycle/.venv/bin/uvicorn backend.main:app --host 127.0.0.1 --port 8000
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,22 @@
+.env
+*.key.json
+service-account*.json
+*.json
+img.zip
+GaylordSortAlgo.zip
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Test images can be large; keep only the folder placeholder.
+tests/test_images/*
+!tests/test_images/.gitkeep
+
+# Centralized pycache (optional via PYTHONPYCACHEPREFIX)
+pycache/
+
+# Secrets (never commit)
+keys/

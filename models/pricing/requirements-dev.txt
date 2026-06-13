@@ -1,0 +1,3 @@
+# no standalone tests here; backend/tests covers the pricing adapter.
+-r requirements.txt
+pytest>=8.0

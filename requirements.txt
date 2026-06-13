@@ -1,0 +1,5 @@
+# Aggregate Python runtime dependencies for the repo.
+# Frontend dependencies remain in frontend/package.json.
+-r backend/requirements.txt
+-r models/pricing/requirements.txt
+-r models/vision/requirements.txt

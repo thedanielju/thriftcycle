@@ -1,0 +1,5 @@
+# Aggregate Python development and test dependencies for the repo.
+-r requirements.txt
+-r backend/requirements-dev.txt
+-r models/pricing/requirements-dev.txt
+-r models/vision/requirements-dev.txt
